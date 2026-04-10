@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio Profissional de Graycielle Brunscky - Secretária Executiva Pleno com experiência nos Ministérios da Economia, Fazenda e Planejamento.">
+    <title>Graycielle Brunscky | Secretária Executiva Pleno</title>
+    
+    <!-- Fontes Modernas (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para ícones profissionais -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e9ecf2 100%);
+            color: #1e293b;
+            line-height: 1.6;
+            padding: 2rem 1rem;
+            min-height: 100vh;
+        }
+
+        /* Container Principal com Efeito Vidro */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 40px;
+            box-shadow: 0 20px 40px -8px rgba(0, 0, 0, 0.1), 0 4px 8px rgba(0, 0, 0, 0.05);
+            padding: 3rem 2.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        /* Tipografia */
+        h1, h2, h3 {
+            font-family: "Playfair Display", serif;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 600;
+            color: #0f172a;
+            margin-bottom: 0.5rem;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: #1e293b;
+            border-bottom: 2px solid rgba(100, 116, 139, 0.2);
+            padding-bottom: 0.75rem;
+            display: inline-block;
+        }
+
+        .subhead {
+            font-size: 1.25rem;
+            font-weight: 400;
+            color: #475569;
+            margin-bottom: 2rem;
+        }
+
+        /* Citação Filosófica (Destaque) */
+        .philosophy-block {
+            background: #1e293b;
+            color: #f8fafc;
+            padding: 2rem;
+            border-radius: 24px;
+            margin: 3rem 0;
+            text-align: center;
+            font-style: italic;
+            font-size: 1.4rem;
+            font-family: "Playfair Display", serif;
+            box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.1);
+            border-left: 6px solid #cbd5e1;
+        }
+
+        /* Layout de Grid para Eventos/Marcos */
+        .event-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 2.5rem 0;
+        }
+
+        .event-card {
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(226, 232, 240, 0.6);
+            text-align: center;
+            padding-bottom: 1.5rem;
+        }
+
+        .event-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 30px -8px rgba(0, 0, 0, 0.15);
+            border-color: #94a3b8;
+        }
+
+        .event-placeholder {
+            height: 180px;
+            background: linear-gradient(145deg, #334155, #1e293b);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .event-card h3 {
+            margin: 1.5rem 1rem 0.5rem;
+            font-size: 1.5rem;
+        }
+
+        .event-year {
+            color: #64748b;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        /* Seção Experiência - Cards de Trabalho */
+        .jobs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .job-card {
+            background: white;
+            padding: 1.75rem 1.5rem;
+            border-radius: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+            border: 1px solid #e2e8f0;
+            transition: background 0.2s ease;
+        }
+
+        .job-card:hover {
+            background: #f8fafc;
+            border-color: #cbd5e1;
+        }
+
+        .job-icon {
+            color: #0f172a;
+            font-size: 1.8rem;
+            margin-bottom: 1.25rem;
+            opacity: 0.7;
+        }
+
+        .job-title {
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: #0f172a;
+        }
+
+        .job-place {
+            font-weight: 600;
+            color: #475569;
+            margin-bottom: 0.25rem;
+        }
+
+        .job-level {
+            color: #64748b;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Seção Análise Interpessoal (Iterativa) */
+        .interpersonal-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-top: 3rem;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 30px;
+            padding: 2.5rem;
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+        }
+
+        .interpersonal-text {
+            flex: 2;
+            min-width: 280px;
+        }
+
+        .interpersonal-text h2 {
+            border-bottom: none;
+            margin-bottom: 1rem;
+        }
+
+        .quote-spontaneity {
+            font-size: 1.5rem;
+            line-height: 1.4;
+            font-family: "Playfair Display", serif;
+            color: #0f172a;
+        }
+
+        .analysis-badge {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .analysis-circle {
+            width: 140px;
+            height: 140px;
+            background: #1e293b;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 2.5rem;
+            font-family: "Inter", sans-serif;
+            box-shadow: 0 15px 25px -8px rgba(15, 23, 42, 0.3);
+            margin-bottom: 1rem;
+            border: 4px solid #e2e8f0;
+        }
+
+        /* Rodapé */
+        .footer-meta {
+            margin-top: 4rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #64748b;
+            font-size: 0.9rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(100, 116, 139, 0.2);
+        }
+
+        .btn-modern {
+            background: #1e293b;
+            color: white;
+            border: none;
+            padding: 0.75rem 1.75rem;
+            border-radius: 60px;
+            font-weight: 500;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-modern:hover {
+            background: #0f172a;
+            transform: scale(1.02);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .container {
+                padding: 1.5rem;
+            }
+            h1 {
+                font-size: 2.5rem;
+            }
+            .philosophy-block {
+                font-size: 1.2rem;
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <!-- Cabeçalho Profissional -->
+    <header style="margin-bottom: 2rem;">
+        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.5rem;">
+            <i class="fas fa-briefcase" style="font-size: 2rem; color: #475569;"></i>
+            <span style="font-weight: 600; letter-spacing: 1px; color: #64748b;">SECRETARIADO EXECUTIVO</span>
+        </div>
+        <h1>Graycielle <br>Brunscky</h1>
+        <div class="subhead">
+            <i class="fas fa-star" style="color: #ca8a04; margin-right: 8px;"></i> 
+            Formada em Secretária Executiva Pleno · Atuação em Ministérios Federais
+        </div>
+    </header>
+
+    <!-- Bloco de Destaque (Formatura e Evento Solene) - Layout de Grid Moderno -->
+    <div class="event-grid">
+        <!-- Card Formatua -->
+        <div class="event-card">
+            <div class="event-placeholder">
+                <i class="fas fa-graduation-cap fa-3x"></i>
+            </div>
+            <h3>MINHA FORMATURA</h3>
+            <div class="event-year">2021</div>
+            <p style="padding: 0 1.5rem; color: #475569;">Conclusão em Secretariado Executivo Pleno</p>
+        </div>
+        
+        <!-- Card Evento Solene -->
+        <div class="event-card">
+            <div class="event-placeholder">
+                <i class="fas fa-building fa-3x"></i>
+            </div>
+            <h3>EVENTO SOLENE</h3>
+            <div class="event-year">TELEBRAS 2020</div>
+            <p style="padding: 0 1.5rem; color: #475569;">Participação e organização executiva</p>
+        </div>
+        
+        <!-- Card Adicional para Equilíbrio Visual (Moderno) -->
+        <div class="event-card">
+            <div class="event-placeholder" style="background: linear-gradient(145deg, #475569, #334155);">
+                <i class="fas fa-phone-alt fa-3x"></i>
+            </div>
+            <h3>BASE SÓLIDA</h3>
+            <div class="event-year">Telecomunicações</div>
+            <p style="padding: 0 1.5rem; color: #475569;">Início da carreira na TELEBRÁS</p>
+        </div>
+    </div>
+
+    <!-- Citação Destaque (Iteração de Conteúdo) -->
+    <div class="philosophy-block">
+        <i class="fas fa-quote-left" style="margin-right: 10px; opacity: 0.6;"></i>
+        O propósito da essência Humana é Sempre a Busca do Conhecimento e Entendimento da Existência e da Matéria.
+        <i class="fas fa-quote-right" style="margin-left: 10px; opacity: 0.6;"></i>
+    </div>
+
+    <!-- Seção Trabalhos Relacionados (CARDS MODERNOS E PADRONIZADOS) -->
+    <h2><i class="fas fa-briefcase" style="margin-right: 12px;"></i> Trabalhos Relacionados</h2>
+    <div class="jobs-grid">
+        
+        <div class="job-card">
+            <div class="job-icon"><i class="fas fa-satellite-dish"></i></div>
+            <div class="job-title">Secretária Júnior</div>
+            <div class="job-place">TELEBRÁS</div>
+            <div class="job-level">Empresa de Telecomunicações de Brasília</div>
+        </div>
+
+        <div class="job-card">
+            <div class="job-icon"><i class="fas fa-chart-pie"></i></div>
+            <div class="job-title">Atendente Setorial</div>
+            <div class="job-place">MINISTÉRIO DO PLANEJAMENTO</div>
+            <div class="job-level">Desenvolvimento e Gestão</div>
+        </div>
+
+        <div class="job-card">
+            <div class="job-icon"><i class="fas fa-industry"></i></div>
+            <div class="job-title">Secretária Executiva</div>
+            <div class="job-place">MINISTÉRIO DA ECONOMIA</div>
+            <div class="job-level">Nível 02 · Indústria, Comércio Exterior e Serviços</div>
+        </div>
+
+        <div class="job-card">
+            <div class="job-icon"><i class="fas fa-coins"></i></div>
+            <div class="job-title">Secretária Executiva Pleno</div>
+            <div class="job-place">MINISTÉRIO DA FAZENDA</div>
+            <div class="job-level">Cargo Atual · Pleno</div>
+        </div>
+    </div>
+
+    <!-- Seção Iterativa: Espontaneidade e Análise Interpessoal (Modernizada) -->
+    <div class="interpersonal-section">
+        <div class="interpersonal-text">
+            <h2 style="border-bottom: none; margin-bottom: 0.5rem;">MINHA ESPONTANEIDADE</h2>
+            <p class="quote-spontaneity">Diante as circunstâncias da vida.</p>
+            <p style="margin-top: 1.5rem; color: #334155;">Capacidade de adaptação e inteligência emocional aplicadas ao ambiente corporativo de alto nível.</p>
+            
+            <!-- Chamada para Ação Iterativa (Botão Moderno) -->
+            <div style="margin-top: 2rem;">
+                <a href="#" class="btn-modern"><i class="far fa-file-alt" style="margin-right: 8px;"></i> Análise Comportamental Completa</a>
+            </div>
+        </div>
+        
+        <div class="analysis-badge">
+            <div class="analysis-circle">IA</div>
+            <h3 style="font-size: 1.3rem; margin-bottom: 0.25rem;">Análise Interpessoal</h3>
+            <p style="color: #64748b;">Perfil Comportamental</p>
+            <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+                <span style="background: #e2e8f0; padding: 0.3rem 0.8rem; border-radius: 40px; font-size: 0.8rem; font-weight: 600;">Assertividade</span>
+                <span style="background: #e2e8f0; padding: 0.3rem 0.8rem; border-radius: 40px; font-size: 0.8rem; font-weight: 600;">Resiliência</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé (Espelhando o "页面更新时间" e "举报不良行为" de forma profissional) -->
+    <div class="footer-meta">
+        <div>
+            <i class="far fa-calendar-alt" style="margin-right: 6px;"></i> 
+            Página atualizada: 2026 · Versão Profissional
+        </div>
+        <div style="display: flex; gap: 1.5rem;">
+            <a href="#" style="color: #64748b; text-decoration: none; font-size: 0.9rem;"><i class="far fa-flag"></i> Reportar</a>
+            <span style="color: #cbd5e1;">|</span>
+            <span>Powered by <i class="fab fa-google"></i> Cloud (Iteração Moderna)</span>
+        </div>
+    </div>
+
+    <!-- Nota de rodapé sutil: Google Sites original substituído por design iterativo -->
+    <div style="margin-top: 1.5rem; font-size: 0.8rem; text-align: right; opacity: 0.5;">
+        *Design moderno inspirado no conteúdo original de Graycielle Brunscky
+    </div>
+</div>
+
+<!-- Pequeno script para simular interação nos botões (apenas melhoria de UX) -->
+<script>
+    (function(){
+        // Pequeno efeito iterativo: ao clicar nos botões "Análise" ou "Reportar", exibe um toast sutil (simulação)
+        const buttons = document.querySelectorAll('.btn-modern, .footer-meta a');
+        buttons.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                if(btn.getAttribute('href') === '#') {
+                    e.preventDefault();
+                    alert('✨ Funcionalidade de protótipo: Esta é uma versão modernizada do site. Em produção, isso levaria a um documento detalhado.');
+                }
+            });
+        });
+        console.log('Site Profissional de Graycielle Brunscky - Versão Iterativa 2026 carregada.');
+    })();
+</script>
+
+</body>
+</html>
